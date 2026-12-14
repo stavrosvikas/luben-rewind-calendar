@@ -122,9 +122,17 @@
 .lrw-door.is-today{outline:3px solid var(--pink);outline-offset:-3px;box-shadow:0 0 26px rgba(255,43,110,.7)}\
 .lrw-hint{text-align:center;font-size:13px;opacity:.75;margin-top:-4px}\
 .lrw-burst{position:fixed;inset:0;pointer-events:none;z-index:2147483646}\
-.lrw-zoom{position:fixed;z-index:2147483645;border-radius:12px;background:#000 center/cover no-repeat;transition:all .45s cubic-bezier(.7,0,.2,1);box-shadow:0 0 80px rgba(255,43,110,.8)}\
-.lrw-zoom .lrw-go{position:absolute;inset:0;display:flex;align-items:flex-end;padding:8vh 6vw;background:linear-gradient(transparent 40%,rgba(0,0,0,.85));font-weight:900;font-size:clamp(20px,4vw,44px);line-height:1.05;opacity:0;transition:opacity .25s .25s}\
+.lrw-zoom{position:fixed;inset:0;z-index:2147483645;overflow:hidden;transform-origin:0 0;will-change:transform;transition:transform .5s cubic-bezier(.7,0,.2,1),border-radius .5s;background:#16171a}\
+.lrw-zoom .lrw-img{position:absolute;inset:0;background:#000 center/cover no-repeat;transition:opacity .35s .3s,filter .5s}\
+.lrw-zoom.full .lrw-img{opacity:.25;filter:blur(6px)}\
+.lrw-zoom .lrw-go{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:0 8vw;text-align:center;opacity:0;transition:opacity .25s .35s}\
 .lrw-zoom.full .lrw-go{opacity:1}\
+.lrw-go .lrw-logo{font-size:clamp(22px,4vw,40px);animation:lrwBeat 1s ease-in-out infinite}\
+.lrw-go p{margin:0;font-weight:800;font-size:clamp(15px,2.4vw,24px);line-height:1.2;max-width:900px}\
+.lrw-go i{display:block;width:120px;height:3px;border-radius:3px;background:rgba(255,255,255,.15);overflow:hidden;position:relative}\
+.lrw-go i::after{content:"";position:absolute;inset:0;width:40%;background:var(--pink);animation:lrwLoad 1s linear infinite}\
+@keyframes lrwBeat{50%{transform:scale(1.06)}}\
+@keyframes lrwLoad{from{transform:translateX(-100%)}to{transform:translateX(250%)}}\
 ';
 
   function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
@@ -334,16 +342,23 @@
   }
 
   /* ---------- open the content page with a zoom ---------- */
-  function launch(doorEl, day) {
-    var b = doorEl.getBoundingClientRect(), z = el('div', 'lrw-zoom', '<div class="lrw-go">' + esc(day.title) + '</div>');
-    z.style.cssText = 'left:' + b.left + 'px;top:' + b.top + 'px;width:' + b.width + 'px;height:' + b.height + 'px;background-image:url("' + day.img + '")';
+  function launch(doorEl, day, stay) {
+    // FLIP: a full-screen layer starts scaled down onto the door and grows with transform only,
+    // so the animation keeps running on the compositor while the next page loads.
+    var b = doorEl.getBoundingClientRect(), W = innerWidth, H = innerHeight;
+    var z = el('div', 'lrw lrw-zoom', '<div class="lrw-img"></div><div class="lrw-go">' + LOGO_HTML + '<p>' + esc(day.title) + '</p><i></i></div>');
+    z.querySelector('.lrw-img').style.backgroundImage = 'url("' + day.img + '")';
+    z.style.transition = 'none';
+    z.style.transform = 'translate(' + b.left + 'px,' + b.top + 'px) scale(' + (b.width / W) + ',' + (b.height / H) + ')';
+    z.style.borderRadius = '60px';
     document.body.appendChild(z);
-    requestAnimationFrame(function () { requestAnimationFrame(function () {
-      z.style.left = '0px'; z.style.top = '0px'; z.style.width = innerWidth + 'px'; z.style.height = innerHeight + 'px'; z.style.borderRadius = '0'; z.classList.add('full');
-    }); });
+    z.getBoundingClientRect(); // commit the start state
+    z.style.transition = ''; z.style.transform = 'none'; z.style.borderRadius = '0'; z.classList.add('full');
     blip(220, .6, 'sine', .06);
-    setTimeout(function () { location.href = day.url; }, 700);
+    if (!stay) setTimeout(function () { location.href = day.url; }, 380);
   }
+  // coming back with the browser's Back button: remove the cover
+  addEventListener('pageshow', function (e) { if (e.persisted) { var z = document.querySelector('.lrw-zoom'); if (z) z.remove(); } });
 
   /* ---------- boot ---------- */
   var mountEl;
@@ -354,6 +369,7 @@
     if (!mountEl) return;
     buildStrip(mountEl);
   }
-  window.LubenRewind = { open: openModal, mount: function (node) { mountEl = node; buildStrip(node); } };
+  window.LubenRewind = { open: openModal,
+    _transition: TEST ? function (i) { var d = document.querySelector('.lrw-door[data-date="' + CONFIG.days[i].date + '"]'); launch(d, CONFIG.days[i], true); } : undefined, mount: function (node) { mountEl = node; buildStrip(node); } };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
