@@ -74,7 +74,13 @@
 .lrw-cta{margin-left:auto;background:var(--pink);color:#fff;border:0;border-radius:999px;padding:11px 20px;font:inherit;font-weight:800;font-size:14px;cursor:pointer;box-shadow:0 0 22px rgba(255,43,110,.6);animation:lrwPulse 1.8s ease-in-out infinite}\
 .lrw-cta:hover{filter:brightness(1.1)}\
 @keyframes lrwPulse{50%{box-shadow:0 0 34px rgba(255,43,110,.95);transform:scale(1.03)}}\
-.lrw-row{display:flex;gap:8px;overflow-x:auto;padding:14px 2px 10px;position:relative;z-index:2;scrollbar-width:none}\
+.lrw-rowwrap{position:relative;z-index:2}\
+.lrw-row{display:flex;gap:8px;overflow-x:auto;padding:14px 2px 10px;position:relative;scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch}\
+.lrw-row.dragging{cursor:grabbing}\
+.lrw-arr{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:32px;height:32px;border-radius:50%;border:0;background:rgba(22,23,26,.92);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 0 0 1px rgba(255,255,255,.15),0 4px 14px rgba(0,0,0,.5);transition:opacity .2s}\
+.lrw-arr:hover{background:var(--pink)}\
+.lrw-arr.l{left:-6px}.lrw-arr.r{right:-6px}\
+.lrw-arr[hidden]{display:flex;opacity:0;pointer-events:none}\
 .lrw-row::-webkit-scrollbar{display:none}\
 .lrw-mini{flex:0 0 auto;width:54px;height:64px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:20px;cursor:pointer;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);transition:transform .15s;background-size:cover;background-position:center;position:relative;overflow:hidden}\
 .lrw-mini small{font-size:9px;font-weight:700;opacity:.7;letter-spacing:1px}\
@@ -169,13 +175,47 @@
       if (s !== 'locked') m.onclick = function () { openModal(day.date); };
       row.appendChild(m);
     });
-    root.appendChild(row);
+    var rw = el('div', 'lrw-rowwrap');
+    var ARR = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>';
+    var aL = el('button', 'lrw-arr l', ARR), aR = el('button', 'lrw-arr r', ARR);
+    aL.setAttribute('aria-label', 'Προηγούμενες μέρες'); aR.setAttribute('aria-label', 'Επόμενες μέρες');
+    aR.querySelector('svg').style.transform = 'scaleX(-1)';
+    function glide(by) {
+      var from = row.scrollLeft, to = Math.max(0, Math.min(row.scrollWidth - row.clientWidth, from + by)), t0 = performance.now(), D = 320;
+      (function step(now) { var k = Math.min(1, (now - t0) / D); row.scrollLeft = from + (to - from) * (1 - Math.pow(1 - k, 3)); if (k < 1) requestAnimationFrame(step); })(t0);
+      setTimeout(function () { row.scrollLeft = to; arrows(); }, D + 80); // lands even if animation frames are paused
+    }
+    aL.onclick = function () { glide(-row.clientWidth * .7); };
+    aR.onclick = function () { glide(row.clientWidth * .7); };
+    function arrows() { aL.hidden = row.scrollLeft < 4; aR.hidden = row.scrollLeft + row.clientWidth > row.scrollWidth - 4; }
+    row.addEventListener('scroll', arrows);
+    if (window.ResizeObserver) new ResizeObserver(arrows).observe(row);
+    // mouse wheel scrolls the row sideways
+    row.addEventListener('wheel', function (e) {
+      if (row.scrollWidth <= row.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+      var before = row.scrollLeft; row.scrollLeft += e.deltaY;
+      if (row.scrollLeft !== before) e.preventDefault();
+    }, { passive: false });
+    // drag with the mouse (touch already scrolls natively)
+    var dragX = null, startLeft = 0, moved = false;
+    row.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse') return; dragX = e.clientX; startLeft = row.scrollLeft; moved = false; });
+    addEventListener('pointermove', function (e) {
+      if (dragX === null) return; var dx = e.clientX - dragX;
+      if (Math.abs(dx) > 4) { moved = true; row.classList.add('dragging'); }
+      if (moved) row.scrollLeft = startLeft - dx;
+    });
+    addEventListener('pointerup', function () { dragX = null; row.classList.remove('dragging'); });
+    row.addEventListener('click', function (e) { if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
+    rw.appendChild(aL); rw.appendChild(row); rw.appendChild(aR);
+    root.appendChild(rw);
     root.appendChild(adBar());
     var wrap = el('div', 'lrw-wrap ' + (CONFIG.containerClass || ''));
     wrap.appendChild(root);
     mount.innerHTML = ''; mount.appendChild(wrap);
     snow(c);
-    var t = row.querySelector('.is-today'); if (t) row.scrollLeft = t.offsetLeft - 60;
+    var t = row.querySelector('.is-today');
+    if (t) row.scrollLeft = t.offsetLeft - 60;
+    arrows();
   }
 
   function adBar() {
