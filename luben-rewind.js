@@ -408,26 +408,18 @@
   }
 
   /* ---------- 300x250: today's door only, same progress as the strip ---------- */
-  var mpuIdx = null;
   function buildMpu(mount) {
     mount.innerHTML = '';
     var box = el('div', 'lrw lrw-mpu'), days = CONFIG.days, first = days[0];
     var sn = el('canvas', 'lrw-snow'); box.appendChild(sn);
     box.appendChild(el('div', '', LOGO_HTML));
-    var avail = days.filter(function (d) { return d.date <= TODAY; }); // today and the days before it, never the future
+    var avail = days.filter(function (d) { return d.date <= TODAY; });
     if (!avail.length) {
       box.appendChild(el('div', 'lrw-door lrw-soon', 'Ξεκινάει<b>' + dayNum(first) + ' ' + MONTHS[+first.date.slice(5, 7)].toUpperCase() + '</b>'));
     } else {
-      if (mpuIdx == null || mpuIdx >= avail.length) mpuIdx = avail.length - 1;
-      var day = avail[mpuIdx], stage = el('div', 'lrw-stage'), d = door(day);
-      stage.appendChild(d);
+      var day = avail[avail.length - 1], stage = el('div', 'lrw-stage'); // only today's door (after 31/12: the last one)
+      stage.appendChild(door(day));
       stage.appendChild(el('div', 'lrw-date', dayNum(day) + ' ' + MONTHS[+day.date.slice(5, 7)].toUpperCase()));
-      var p = el('button', 'lrw-nav p', '‹'), n = el('button', 'lrw-nav n', '›');
-      p.setAttribute('aria-label', 'Προηγούμενη μέρα'); n.setAttribute('aria-label', 'Επόμενη μέρα');
-      p.hidden = mpuIdx === 0; n.hidden = mpuIdx === avail.length - 1;
-      p.onclick = function () { mpuIdx--; blip(600, .05, 'triangle', .04); buildMpu(mount); };
-      n.onclick = function () { mpuIdx++; blip(700, .05, 'triangle', .04); buildMpu(mount); };
-      stage.appendChild(p); stage.appendChild(n);
       box.appendChild(stage);
     }
     var ad = adBar(true); if (CLICK) ad.href = CLICK + encodeURIComponent(CONFIG.sponsor.url); box.appendChild(ad);
