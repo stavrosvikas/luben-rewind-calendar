@@ -19,22 +19,19 @@
     storageKey: 'lubenRewind2026',
     containerClass: 'container', // luben.tv home sections use .container (max 980px, centered)
     days: [
-      { date: '2026-12-16', type: 'Game',  title: 'ΛΟΥΜΠΕΝΟΛΕΞΗ DAILY', url: 'https://luben.tv/games/lubenolexi', img: 'https://luben.tv/games/assets/games/lubenolexi.jpg?v=dbda0c6a', line: '' },
-      { date: '2026-12-17', type: 'Video', title: 'First Dates: Ξαναμμένη Ευβοιώτισσα και locked in Σαλονικιός', url: 'https://luben.tv/video/first-dates-xanammeni-evvoiotissa-kai-locked-in-saloni-277291', img: 'https://cdnv2.luben.tv/uploads/2026/10/swm-6abfcbe847592-18999.jpg', line: '' },
-      { date: '2026-12-18', type: 'Story', title: 'Πρωταθλήτρια κόσμου η Ελλαδάρα στα Pokémon', url: 'https://luben.tv/story/protathlitria-kosmou-i-elladara-sta-pokemon-sikose-to-kypello-ston-ourano-279810', img: 'https://cdnv2.luben.tv/uploads/2026/11/swm-6aec8f9776a86-cropped-alakazam.jpg', line: '' },
-      { date: '2026-12-19', type: 'Video', title: 'ΕΚΤΟΣ ελέγχου Ποτσέπης δίνει στον Κουσουλό τη συνέντευξη της ζωής του', url: 'https://luben.tv/video/ektos-elegchou-potsepis-dinei-ston-kou-281048', img: 'https://cdnv2.luben.tv/uploads/2026/11/swm-6b04738065735-1-6.jpg', line: '' },
-      { date: '2026-12-20', type: 'Video', title: 'Τα σαγόνια του ΛΑΓΟΚΕΦΑΛΟΥ', url: 'https://luben.tv/video/ta-sagonia-tou-lagokefalou-official-trailer-273171', img: 'https://cdnv2.luben.tv/uploads/2026/06/swm-6a5e37bb7d1cc-11111.jpg', line: '' },
-      { date: '2026-12-21', type: 'Video', title: 'GNTM: Έξαλλη υποψήφια από Κατερίνη μπριζώνει άσχημα', url: 'https://luben.tv/video/gntm-exalli-ypopsifia-apo-katerini-brizo-276805', img: 'https://cdnv2.luben.tv/uploads/2026/09/swm-6ab52510e9705-189.jpg', line: '' },
-      { date: '2026-12-22', type: 'Game',  title: 'ΛΟΥΜΠΕΝ ΤΑΡΩ', url: 'https://luben.tv/games/lubentaro', img: 'https://luben.tv/games/assets/games/lubentaro.jpg?v=9810c45d', line: '' },
-      { date: '2026-12-23', type: 'Video', title: 'Ακόμα και τον Νίνο κατάφερε να κάψει ο Λάγιος', url: 'https://luben.tv/video/akoma-kai-ton-nino-katafere-na-kapsei-o-l-276396', img: 'https://cdnv2.luben.tv/uploads/2026/09/swm-6b12ee0ab9669-1-5.jpg', line: '' },
-      { date: '2026-12-24', type: 'Video', title: 'ΤΟΠ 10 — ΤΑ ΠΙΟ LEGENDARY ΣΑΡΔΑΜ', url: 'https://luben.tv/video/top-10-ta-pio-legendary-sardam-276869', img: 'https://cdnv2.luben.tv/uploads/2026/09/swm-6ab66b68b0e55-feat_%CF%83%CE%B1%CF%81%CE%B4%CE%B1%CE%BC-2.jpg', line: '' },
-      { date: '2026-12-25', type: 'Game',  title: 'GTA GR', url: 'https://luben.tv/games/gtagr', img: 'https://luben.tv/games/assets/games/gtagr.jpg?v=46a5fad1', line: '' },
-      { date: '2026-12-26', type: 'Video', title: 'Ρουκ Ζουκ: Αποφασισμένος πιτσιρικάς την πέφτει στη Ζέτα Μακρυπούλια', url: 'https://luben.tv/video/rouk-zouk-apofasismenos-pitsirikas-t-266003', img: 'https://cdnv2.luben.tv/uploads/2026/01/swm-6968fbff6aa01-81.jpg', line: '' },
-      { date: '2026-12-27', type: 'Video', title: 'ΨΙΛΟΝΑΡΚΙΣΣΟΣ ΜΠΡΟ ονόματι ΝΙΚΟΔΗΜΟΣ πάει GNTM', url: 'https://luben.tv/video/psilonarkissos-bro-onomati-nikodimo-277173', img: 'https://cdnv2.luben.tv/uploads/2026/10/swm-6abe52fea2768-1.jpg', line: '' },
-      { date: '2026-12-28', type: 'Video', title: 'First Dates: Άρρωστος μαλλάκιας κατακτά 9,7/10 Πατρινιά', url: 'https://luben.tv/video/first-dates-arrostos-mallakias-xeperna-ta-red-flags-ka-277618', img: 'https://cdnv2.luben.tv/uploads/2026/10/swm-6ac8eb8f2e1eb-adidas-orizontio-thumb.jpg', line: '' },
-      { date: '2026-12-29', type: 'Story', title: 'ΛΑΓΟΚΕΦΑΛΟΣMAXXING', url: 'https://luben.tv/story/lagokefalost-at-sea-272930', img: 'https://cdnv2.luben.tv/uploads/2026/06/swm-6a54d400f0359-cropped-05.jpg', line: '' },
-      { date: '2026-12-30', type: 'Video', title: '«ΕΚΕΙ ΠΟΥ ΕΧΕΙ ΤΑΞΙΔΕΨΕΙ ΑΥΤΟΣ»', url: 'https://luben.tv/video/ekei-pou-echei-taxidepsei-aftos-%E2%9C%8D-278549', img: 'https://cdnv2.luben.tv/uploads/2026/10/swm-6ad7463251fa6-cropped-%CE%A3%CF%84%CE%B9%CE%B3%CE%BC%CE%B9%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%BF%CE%B8%CF%8C%CE%BD%CE%B7%CF%82-2026-10-19-115020.jpg', line: '' },
-      { date: '2026-12-31', type: 'Story', title: 'ATHENS WRAPPED 2026', url: 'https://luben.tv/story/athens-wrapped-2026-281767', img: 'https://cdnv2.luben.tv/uploads/2026/12/swm-6b12e51b2a3f9-cropped-966e61c7-3a7c-451f-b22e-b33283acdc45.jpg', line: '' }
+      {date: "2026-12-19", type: "Video", title: "ΚΑΛΗΝΥΧΤΑ ΓΛΥΚΙΑ ΠΡΙΓΚΙΠΙΣΣΑ: Όλο το drama με την κολλητή του Αργυρού", url: "https://luben.tv/video/kalinychta-glykia-prigkipissa-olo-to-drama-277781", img: "https://cdnv2.luben.tv/uploads/2026/10/swm-6ace4e3b42fe6-1-.jpg", line: ""},
+      {date: "2026-12-20", type: "Video", title: "ΜΟΥΦΑ ΒΙΒΛΙΟ για να το παίζετε διανοούμενοι, στο Dragons' Den", url: "https://luben.tv/video/moufa-vivlio-gia-na-to-paizete-dianoou-279087", img: "https://cdnv2.luben.tv/uploads/2026/10/swm-6ae3328e17da6-1-8.jpg", line: ""},
+      {date: "2026-12-21", type: "Video", title: "ΨΙΛΟΝΑΡΚΙΣΣΟΣ ΜΠΡΟ ονόματι ΝΙΚΟΔΗΜΟΣ πάει GNTM", url: "https://luben.tv/video/psilonarkissos-bro-onomati-nikodimo-277173", img: "https://cdnv2.luben.tv/uploads/2026/10/swm-6abe52fea2768-1.jpg", line: ""},
+      {date: "2026-12-22", type: "Video", title: "Τύπισσα με καλή διατροφή λούζει First Date με Οδυσσέα", url: "https://luben.tv/video/typissa-me-kali-diatrofi-louzei-first-date-me-o-280217", img: "https://cdnv2.luben.tv/uploads/2026/11/swm-6af4858432849-1b.jpg", line: ""},
+      {date: "2026-12-23", type: "Video", title: "ΕΚΤΟΣ ελέγχου Ποτσέπης δίνει στον Κουσουλό τη συνέντευξη της ζωής του", url: "https://luben.tv/video/ektos-elegchou-potsepis-dinei-ston-kou-281048", img: "https://cdnv2.luben.tv/uploads/2026/11/swm-6b04738065735-1-6.jpg", line: ""},
+      {date: "2026-12-24", type: "Video", title: "First Dates: «Βαρόνος της Νύχτας» ρίχνει άκυρο στη J-Lo των Ιωαννίνων", url: "https://luben.tv/video/first-dates-aftoapokaloumenos-varonos-tis-ny-277420", img: "https://cdnv2.luben.tv/uploads/2026/10/swm-6ac4e1fcea70b-1-3.jpg", line: ""},
+      {date: "2026-12-25", type: "Video", title: "First Dates: Αυτοαποκαλούμενος ΤΡΑΠΕΡ από Λαμία", url: "https://luben.tv/video/first-dates-aftoapokaloumenos-traper-apo-lami-278869", img: "https://cdnv2.luben.tv/uploads/2026/10/swm-6adb5d31a398d-18999777.jpg", line: ""},
+      {date: "2026-12-26", type: "Video", title: "Διαστρεβλάκης-Παπακωστοπούλου off camera στο OPEN", url: "https://luben.tv/video/diastrevlakis-papakostopoulou-ginon-281240", img: "https://cdnv2.luben.tv/uploads/2026/11/swm-6b085c231d260-1-8.jpg", line: ""},
+      {date: "2026-12-27", type: "Video", title: "Enterpreneur από Βερσαλλίες δίνει One Woman Show στο Dragons' Den", url: "https://luben.tv/video/enterpreneur-apo-versallies-dinei-one-woman-show-sto-dragons-den-278693", img: "https://cdnv2.luben.tv/uploads/2026/10/swm-6ad8efc085304-1-7.jpg", line: ""},
+      {date: "2026-12-28", type: "Video", title: "GNTM: Έξαλλη υποψήφια από Κατερίνη μπριζώνει άσχημα", url: "https://luben.tv/video/gntm-exalli-ypopsifia-apo-katerini-brizo-276805", img: "https://cdnv2.luben.tv/uploads/2026/09/swm-6ab52510e9705-189.jpg", line: ""},
+      {date: "2026-12-29", type: "Video", title: "ΚΑΡΒΕΛΑΣ IS BACK: Ο Νίκος πήγε στον Μπογδάνο", url: "https://luben.tv/video/karvelas-is-back-o-nikos-pige-ston-bogdano-276573", img: "https://cdnv2.luben.tv/uploads/2026/09/swm-6aad47b89b39c-1898.jpg", line: ""},
+      {date: "2026-12-30", type: "Video", title: "First Dates: Άρρωστος μαλλάκιας κατακτά 9,7/10 Πατρινιά", url: "https://luben.tv/video/first-dates-arrostos-mallakias-xeperna-ta-red-flags-ka-277618", img: "https://cdnv2.luben.tv/uploads/2026/10/swm-6ac8eb8f2e1eb-adidas-orizontio-thumb.jpg", line: ""},
+      {date: "2026-12-31", type: "Video", title: "First Dates: Ξαναμμένη Ευβοιώτισσα και locked in Σαλονικιός", url: "https://luben.tv/video/first-dates-xanammeni-evvoiotissa-kai-locked-in-saloni-277291", img: "https://cdnv2.luben.tv/uploads/2026/10/swm-6abfcbe847592-18999.jpg", line: ""}
     ]
   };
 
@@ -110,6 +107,8 @@
 .lrw-modal.on .lrw-panel{transform:none}\
 .lrw-x{position:absolute;top:12px;right:14px;background:none;border:0;color:#fff;font-size:28px;cursor:pointer;opacity:.7;z-index:3}\
 .lrw-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}\
+.lrw-door.is-final{grid-column:1/-1;aspect-ratio:auto;height:clamp(150px,26vw,230px)}\
+.lrw-door.is-final .lrw-cap{font-size:15px;padding:30px 14px 12px}\
 @media(max-width:767px){.lrw-strip{margin:12px 10px;padding:14px 14px 10px;border-radius:14px}.lrw-cta{padding:9px 14px;font-size:13px}}\
 @media(max-width:520px){.lrw-grid{gap:7px}.lrw-logo{font-size:19px}.lrw-panel{padding:16px}.lrw-head{gap:10px}.lrw-cta{margin-left:0;width:100%}.lrw-ad-main{gap:10px;padding:9px 10px 9px 12px}.lrw-ad-logo{height:12px}.lrw-ad-ball{width:28px;height:36px}.lrw-ad-sep{display:none}.lrw-ad-txt{font-size:10px}.lrw-ad-txt b{font-size:12px;line-height:1.15}.lrw-ad-go{width:30px;height:30px}}\
 .lrw-door{position:relative;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:#222 center/cover no-repeat;border:1px solid rgba(255,255,255,.12);cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:none}\
@@ -123,8 +122,8 @@
 .lrw-hint{text-align:center;font-size:13px;opacity:.75;margin-top:-4px}\
 .lrw-burst{position:fixed;inset:0;pointer-events:none;z-index:2147483646}\
 .lrw-zoom{position:fixed;inset:0;z-index:2147483645;overflow:hidden;transform-origin:0 0;will-change:transform;transition:transform .5s cubic-bezier(.7,0,.2,1),border-radius .5s;background:#16171a}\
-.lrw-zoom .lrw-img{position:absolute;inset:0;background:#000 center/cover no-repeat;transition:opacity .35s .3s,filter .5s}\
-.lrw-zoom.full .lrw-img{opacity:.25;filter:blur(6px)}\
+.lrw-zoom .lrw-img{position:absolute;inset:0;background:#000 center/cover no-repeat;transition:opacity .3s .3s}\
+.lrw-zoom.full .lrw-img{opacity:.22}\
 .lrw-zoom .lrw-go{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:0 8vw;text-align:center;opacity:0;transition:opacity .25s .35s}\
 .lrw-zoom.full .lrw-go{opacity:1}\
 .lrw-go .lrw-logo{font-size:clamp(22px,4vw,40px);animation:lrwBeat 1s ease-in-out infinite}\
@@ -249,7 +248,8 @@
     panel.appendChild(x);
     panel.appendChild(el('div', '', LOGO_HTML));
     var grid = el('div', 'lrw-grid');
-    CONFIG.days.forEach(function (day) { grid.appendChild(door(day)); });
+    CONFIG.days.forEach(function (day, i) { var dd = door(day); if (i === CONFIG.days.length - 1 && CONFIG.days.length % 4 === 1) dd.classList.add('is-final'); grid.appendChild(dd); });
+    warmImages();
     panel.appendChild(grid);
     panel.appendChild(el('div', 'lrw-hint', 'Ξύσε με το δάχτυλο ή το ποντίκι. Κάθε μέρα ανοίγει ένα καινούριο.'));
     panel.appendChild(el('div', '', '<div style="height:12px"></div>'));
@@ -287,9 +287,9 @@
     x.globalAlpha = .18; x.fillStyle = '#fff';
     for (var i = 0; i < 40; i++) { x.beginPath(); x.arc(Math.random() * w, Math.random() * h, 1 + Math.random() * 2.5, 0, 7); x.fill(); }
     x.globalAlpha = 1; x.textAlign = 'center'; x.fillStyle = '#fff';
-    x.font = '900 ' + Math.round(w * .42) + 'px ' + getComputedStyle(doorEl).fontFamily;
+    x.font = '900 ' + Math.round(Math.min(w * .42, h * .42)) + 'px ' + getComputedStyle(doorEl).fontFamily;
     x.fillText(dayNum(day), w / 2, h * .52);
-    x.font = '800 ' + Math.round(w * .1) + 'px ' + getComputedStyle(doorEl).fontFamily;
+    x.font = '800 ' + Math.round(Math.min(w * .1, h * .1)) + 'px ' + getComputedStyle(doorEl).fontFamily;
     x.fillText(state(day) === 'today' ? 'ΞΥΣΕ ΜΕ' : 'ΤΟ ΕΧΑΣΕΣ;', w / 2, h * .7);
     x.fillText(state(day) === 'today' ? '✦ ΣΗΜΕΡΑ ✦' : 'ΞΥΣΕ ΤΟ', w / 2, h * .8);
     x.globalCompositeOperation = 'destination-out';
@@ -311,12 +311,18 @@
       c.style.transition = 'opacity .35s'; c.style.opacity = 0;
       setTimeout(function () { c.remove(); }, 400);
       markOpened(day.date); jingle(); burst(doorEl);
-      setTimeout(function () { launch(doorEl, day); }, 350);
+      setTimeout(function () { launch(doorEl, day); }, 300);
     }
     c.addEventListener('pointerdown', function (e) { prefetch(day.url); down = true; last = null; c.setPointerCapture(e.pointerId); scratch(pt(e)); });
     c.addEventListener('pointermove', function (e) { if (down) scratch(pt(e)); });
     c.addEventListener('pointerup', function () { down = false; });
     c.addEventListener('pointercancel', function () { down = false; });
+  }
+
+  var warmed = false;
+  function warmImages() {
+    if (warmed) return; warmed = true;
+    CONFIG.days.forEach(function (d) { var im = new Image(); im.decoding = 'async'; im.src = d.img; if (im.decode) im.decode().catch(function () {}); });
   }
 
   /* ---------- warm up the target page while the user scratches ---------- */
@@ -355,7 +361,7 @@
     z.getBoundingClientRect(); // commit the start state
     z.style.transition = ''; z.style.transform = 'none'; z.style.borderRadius = '0'; z.classList.add('full');
     blip(220, .6, 'sine', .06);
-    if (!stay) setTimeout(function () { location.href = day.url; }, 380);
+    if (!stay) setTimeout(function () { location.href = day.url; }, 520);
   }
   // coming back with the browser's Back button: remove the cover
   addEventListener('pageshow', function (e) { if (e.persisted) { var z = document.querySelector('.lrw-zoom'); if (z) z.remove(); } });
@@ -365,6 +371,7 @@
   function refresh() { if (mountEl) buildStrip(mountEl); }
   function boot() {
     var st = el('style'); st.textContent = css; document.head.appendChild(st);
+    ['https://luben.tv', 'https://cdnv2.luben.tv'].forEach(function (h) { if (location.origin === h) return; var l = el('link'); l.rel = 'preconnect'; l.href = h; document.head.appendChild(l); });
     mountEl = document.getElementById('luben-rewind');
     if (!mountEl) return;
     buildStrip(mountEl);
