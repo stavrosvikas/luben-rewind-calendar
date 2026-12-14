@@ -13,7 +13,8 @@
       url: 'https://promos.stoiximan.gr/christmas-calendar-2026/index.html',
       // exact line from the footer of the Stoiximan Christmas Calendar page
       legal: '21+ | ΑΡΜΟΔΙΟΣ ΡΥΘΜΙΣΤΗΣ ΕΕΕΠ | ΚΙΝΔΥΝΟΣ ΕΘΙΣΜΟΥ & ΑΠΩΛΕΙΑΣ ΠΕΡΙΟΥΣΙΑΣ | ΕΟΠΑΕ - ΓΡΑΜΜΗ ΣΥΜΒΟΥΛΕΥΤΙΚΗΣ: 1114 | ΠΑΙΞΕ ΥΠΕΥΘΥΝΑ',
-      eeep: 'data:image/png;base64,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', // ΕΕΕΠ logo from the footer of the Stoiximan Christmas Calendar page (assets/eeep-logo-color.png)
+      legalShort: '21+ | ΠΑΙΞΕ ΥΠΕΥΘΥΝΑ',
+    eeep: 'data:image/png;base64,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', // ΕΕΕΠ logo from the footer of the Stoiximan Christmas Calendar page (assets/eeep-logo-color.png)
       logo: 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22108%22 height=%2216%22 viewBox=%220 0 108 16%22 fill=%22none%22%3E%3Cpath d=%22M59.9425 15.6575H55.51V3.4255H59.9425V15.6575ZM39.9419 3.4255H35.5094V15.6575H39.9419V3.4255ZM39.9419 0.916607H35.5094V2.58181H39.9419V0.916607ZM59.9425 0.916607H55.51V2.58181H59.9425V0.916607ZM34.5431 9.54189C34.5431 13.3209 31.8449 15.9571 27.9133 15.9571C23.9816 15.9571 21.2834 13.3209 21.2834 9.54189C21.2834 5.84354 23.896 3.12378 27.9133 3.12595C31.9305 3.12378 34.5431 5.84354 34.5431 9.54189ZM30.1971 9.52736C30.1971 7.89958 29.4215 6.66363 27.9132 6.66363C26.4049 6.66363 25.6293 7.89958 25.6293 9.52736C25.6293 11.1551 26.3764 12.3911 27.9132 12.3911C29.45 12.3911 30.1971 11.1551 30.1971 9.52736ZM77.3459 3.12595C75.1296 3.12595 73.9802 4.675 73.2076 7.02973V7.02849C73.2076 4.9744 71.9539 3.12595 69.7636 3.12595C67.5476 3.12595 66.3982 4.67447 65.6256 7.02849V3.4255H61.1932V15.6575H65.6256V11.2894C65.6295 8.77698 66.7545 7.30558 67.6812 7.30558C68.3981 7.30558 68.7751 7.77975 68.7751 8.85619V15.6575H73.2076V11.3023C73.2076 8.78194 74.3352 7.30558 75.2635 7.30558C75.9804 7.30558 76.3575 7.77975 76.3575 8.85619V15.6575H80.7899V7.02849C80.7899 4.9744 79.5363 3.12595 77.3459 3.12595ZM20.7782 11.9924C20.5652 12.1033 20.3284 12.1428 20.0799 12.1428C19.4586 12.1428 18.93 11.7734 18.93 10.9815V5.79999H20.8769V3.4255H18.93V0.916607L14.4975 1.60289V11.6523C14.4975 14.535 16.1738 15.9571 18.6523 15.9571C19.6406 15.9571 21.0305 15.54 21.6172 15.0848L20.7782 11.9924ZM93.835 8.56488V15.6575H89.4025V13.6094C88.6656 14.9292 87.4256 15.9571 85.5957 15.9571C83.3608 15.9571 81.6693 14.4126 81.6693 12.0121C81.6693 9.53223 83.5833 8.06009 85.9505 8.06009C87.7521 8.06009 89.0654 8.74289 89.4025 9.00147C89.4025 7.54341 88.2367 6.77705 86.5236 6.77705C85.2991 6.77705 84.0158 7.39969 83.4524 7.80763L82.5384 4.4387C84.0015 3.58646 85.8903 3.12595 87.8994 3.12595C91.5254 3.12595 93.835 5.15375 93.835 8.56488ZM89.4025 10.2906C88.9202 10.0727 88.3533 9.90061 87.6413 9.90061C86.7019 9.90061 85.8904 10.5381 85.8904 11.5678C85.8904 12.4676 86.6521 13.0534 87.4539 13.0534C88.9715 13.0534 89.4025 11.5188 89.4025 10.2906ZM9.16886 5.59754C7.79616 5.59754 6.53786 6.24846 6.07524 7.08034H6.81673C8.32535 7.08034 9.15274 8.01963 9.15274 9.23179C9.15274 10.8377 7.48548 11.8994 5.27745 11.8994C3.95503 11.8994 2.16547 11.4566 1.12387 10.7772L0 14.9198C1.55515 15.6372 3.67799 15.9571 5.31628 15.9571C10.4916 15.9571 13.531 13.3945 13.531 10.1291C13.531 7.32431 11.5565 5.59754 9.16886 5.59754ZM47.7259 7.42164C45.8214 7.42164 45.2587 5.13535 45.4378 3.4255H40.9083C40.7146 6.01361 41.8123 8.64452 44.3017 9.82163C44.3017 9.82163 41.6712 10.9815 40.9083 15.6575H45.4378C45.6542 13.4138 46.7622 11.9062 47.7259 11.1863C48.6896 11.9062 49.7977 13.4138 50.014 15.6575H54.5436C53.7806 10.9815 51.1502 9.82163 51.1502 9.82163C53.6395 8.64452 54.7372 6.01361 54.5436 3.4255H50.014C50.1931 5.13535 49.6304 7.42164 47.7259 7.42164ZM103.656 3.12595C101.44 3.12595 100.291 4.67447 99.5181 7.02849V3.4255H95.0856V15.6575H99.5181V11.2894C99.522 8.77698 100.647 7.30558 101.574 7.30558C102.29 7.30558 102.668 7.77975 102.668 8.85619V15.6575H107.1V7.02849C107.1 4.9744 105.846 3.12595 103.656 3.12595ZM4.36211 10.3595C5.73481 10.3595 6.99311 9.70859 7.45573 8.87671H6.71423C5.20562 8.87671 4.37822 7.93742 4.37822 6.72526C4.37822 5.11938 6.04549 4.05768 8.25351 4.05768C9.57593 4.05768 11.3655 4.50049 12.4071 5.17981L13.531 1.03727C11.9758 0.319877 9.85297 0 8.21469 0C3.03935 0 2.4633e-06 2.56254 2.4633e-06 5.82792C2.4633e-06 8.63274 1.97452 10.3595 4.36211 10.3595Z%22 fill=%22white%22/%3E%3C/svg%3E' // white wordmark, inlined from assets/stoiximan-logo-white.svg
     },
     storageKey: 'lubenRewind2026',
@@ -99,6 +100,35 @@
 .lrw-ad-ball+.lrw-ad-go{margin-left:6px}\
 .lrw-ad-legal{display:flex;align-items:center;gap:8px;padding:5px 16px;font-size:9px;font-weight:600;letter-spacing:.3px;background:#0055ff;color:#fff}\
 .lrw-ad-eeep{width:20px;height:20px;flex:0 0 auto;border-radius:3px}\
+.lrw-play{position:absolute;left:50%;top:42%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(255,43,110,.92);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 4px rgba(255,255,255,.25),0 6px 18px rgba(0,0,0,.5);pointer-events:none;transition:transform .2s}\
+.lrw-play svg{width:22px;height:22px;margin-left:3px}\
+.lrw-door:hover .lrw-play{transform:scale(1.12)}\
+.lrw-mpu .lrw-stage{position:relative;flex:1 1 auto;min-height:0;display:flex}\
+.lrw-mpu .lrw-nav{position:absolute;top:50%;z-index:3;width:26px;height:26px;margin-top:-13px;border:0;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font:900 16px/1 inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}\
+.lrw-mpu .lrw-nav.p{left:4px}.lrw-mpu .lrw-nav.n{right:4px}.lrw-mpu .lrw-nav[hidden]{display:none}\
+.lrw-mpu .lrw-date{position:absolute;top:6px;right:6px;z-index:3;background:rgba(0,0,0,.6);border-radius:6px;padding:2px 6px;font-size:10px;font-weight:900}\
+.lrw-mpu{position:relative;width:300px;height:250px;overflow:hidden;border-radius:10px;background:radial-gradient(120% 90% at 50% 0,#3a0f2a,#16171a 70%);display:flex;flex-direction:column;padding:8px;gap:6px}\
+.lrw-mpu>canvas.lrw-snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}\
+.lrw-mpu .lrw-logo{position:relative;font-size:15px;text-align:center}\
+.lrw-mpu .lrw-door{position:relative;flex:1 1 auto;min-height:0;aspect-ratio:auto;width:100%;border-radius:8px}\
+.lrw-mpu .lrw-cap{font-size:11px;padding:18px 8px 6px}\
+.lrw-mpu .lrw-type{font-size:9px}\
+.lrw-mpu .lrw-ad{margin:0;border-radius:8px;flex:0 0 auto}\
+.lrw-mpu .lrw-ad-main{gap:8px;padding:5px 6px 5px 9px}\
+.lrw-mpu .lrw-ad-logo{height:10px}\
+.lrw-mpu .lrw-ad-txt{font-size:8px;line-height:1.1}\
+.lrw-mpu .lrw-ad-txt b{font-size:11px}\
+.lrw-mpu .lrw-ad-ball{display:none}\
+.lrw-mpu .lrw-ad-go{width:22px;height:22px}\
+.lrw-mpu .lrw-ad-go svg{width:11px;height:11px}\
+.lrw-mpu .lrw-ad{background:#0055ff}\
+.lrw-mpu .lrw-ad-go{background:#01143c}\
+.lrw-mpu .lrw-ad-sep{background:rgba(255,255,255,.35)}\
+.lrw-mpu .lrw-ad-txt{opacity:1}\
+.lrw-mpu .lrw-ad-legal{justify-content:center;padding:2px 9px;gap:5px;font-size:7.5px;background:#01143c}\
+.lrw-mpu .lrw-ad-eeep{width:12px;height:12px;border-radius:2px}\
+.lrw-mpu .lrw-soon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-weight:900;text-transform:uppercase;font-size:13px;letter-spacing:.5px}\
+.lrw-mpu .lrw-soon b{font-size:34px;color:var(--pink)}\
 @media(max-width:520px){.lrw-ad-txt b{font-size:14px}.lrw-ad-legal{font-size:8px}}\
 .lrw-snow{position:absolute;inset:0;pointer-events:none;z-index:1}\
 .lrw-modal{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(8,8,12,.82);backdrop-filter:blur(6px);opacity:0;transition:opacity .25s}\
@@ -225,14 +255,14 @@
     arrows();
   }
 
-  function adBar() {
+  function adBar(shortLegal) {
     var s = CONFIG.sponsor;
     var a = el('a', 'lrw-ad',
       '<span class="lrw-ad-main"><img class="lrw-ad-logo" alt="Stoiximan" src="' + s.logo + '"><span class="lrw-ad-sep"></span>' +
       '<span class="lrw-ad-txt">' + esc(s.lead) + '<b>' + esc(s.text) + '</b></span>' +
       '<svg class="lrw-ad-ball" viewBox="0 0 40 50" aria-hidden="true"><defs><radialGradient id="lrwBall" cx="35%" cy="38%" r="70%"><stop offset="0" stop-color="#6fa2ff"/><stop offset=".45" stop-color="#1f5cff"/><stop offset="1" stop-color="#0a2fa8"/></radialGradient><linearGradient id="lrwCap" x1="0" x2="1"><stop offset="0" stop-color="#8a5a14"/><stop offset=".5" stop-color="#ffd76a"/><stop offset="1" stop-color="#8a5a14"/></linearGradient></defs><path d="M17 6a3 3 0 1 1 6 0" fill="none" stroke="url(#lrwCap)" stroke-width="2"/><rect x="14" y="6" width="12" height="7" rx="1.5" fill="url(#lrwCap)"/><circle cx="20" cy="31" r="17.5" fill="url(#lrwBall)"/><ellipse cx="13" cy="23" rx="5" ry="3.2" fill="#fff" opacity=".45" transform="rotate(-35 13 23)"/></svg>' +
       '<span class="lrw-ad-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>' +
-      '<span class="lrw-ad-legal"><img class="lrw-ad-eeep" alt="ΕΕΕΠ" src="' + s.eeep + '"><span>' + esc(s.legal) + '</span></span>');
+      '<span class="lrw-ad-legal"><img class="lrw-ad-eeep" alt="ΕΕΕΠ" src="' + s.eeep + '"><span>' + esc(shortLegal ? s.legalShort : s.legal) + '</span></span>');
     a.href = CONFIG.sponsor.url; a.target = '_blank'; a.rel = 'noopener sponsored';
     return a;
   }
@@ -270,6 +300,7 @@
     d.style.backgroundImage = 'url("' + day.img + '")';
     d.appendChild(el('div', 'lrw-type', esc(day.type)));
     d.appendChild(el('div', 'lrw-cap', esc(day.title)));
+    if (isOpened(day) && /video/i.test(day.type)) d.appendChild(el('div', 'lrw-play', '<svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg>'));
     if (isOpened(day)) { d.onpointerenter = function () { prefetch(day.url); }; d.onclick = function () { prefetch(day.url); launch(d, day); }; return d; }
     requestAnimationFrame(function () { scratchCover(d, day); });
     return d;
@@ -361,20 +392,59 @@
     z.getBoundingClientRect(); // commit the start state
     z.style.transition = ''; z.style.transform = 'none'; z.style.borderRadius = '0'; z.classList.add('full');
     blip(220, .6, 'sine', .06);
-    if (!stay) setTimeout(function () { location.href = day.url; }, 520);
+    if (!stay) setTimeout(function () { go(day.url); }, 520);
   }
   // coming back with the browser's Back button: remove the cover
   addEventListener('pageshow', function (e) { if (e.persisted) { var z = document.querySelector('.lrw-zoom'); if (z) z.remove(); } });
 
+  var CLICK = '';
+  function go(url) {
+    url = CLICK + (CLICK ? encodeURIComponent(url) : url);
+    if (window.top !== window) { try { window.top.location.href = url; return; } catch (e) { window.open(url, '_blank'); return; } }
+    location.href = url;
+  }
+
+  /* ---------- 300x250: today's door only, same progress as the strip ---------- */
+  var mpuIdx = null;
+  function buildMpu(mount) {
+    mount.innerHTML = '';
+    var box = el('div', 'lrw lrw-mpu'), days = CONFIG.days, first = days[0];
+    var sn = el('canvas', 'lrw-snow'); box.appendChild(sn);
+    box.appendChild(el('div', '', LOGO_HTML));
+    var avail = days.filter(function (d) { return d.date <= TODAY; }); // today and the days before it, never the future
+    if (!avail.length) {
+      box.appendChild(el('div', 'lrw-door lrw-soon', 'Ξεκινάει<b>' + dayNum(first) + ' ' + MONTHS[+first.date.slice(5, 7)].toUpperCase() + '</b>'));
+    } else {
+      if (mpuIdx == null || mpuIdx >= avail.length) mpuIdx = avail.length - 1;
+      var day = avail[mpuIdx], stage = el('div', 'lrw-stage'), d = door(day);
+      stage.appendChild(d);
+      stage.appendChild(el('div', 'lrw-date', dayNum(day) + ' ' + MONTHS[+day.date.slice(5, 7)].toUpperCase()));
+      var p = el('button', 'lrw-nav p', '‹'), n = el('button', 'lrw-nav n', '›');
+      p.setAttribute('aria-label', 'Προηγούμενη μέρα'); n.setAttribute('aria-label', 'Επόμενη μέρα');
+      p.hidden = mpuIdx === 0; n.hidden = mpuIdx === avail.length - 1;
+      p.onclick = function () { mpuIdx--; blip(600, .05, 'triangle', .04); buildMpu(mount); };
+      n.onclick = function () { mpuIdx++; blip(700, .05, 'triangle', .04); buildMpu(mount); };
+      stage.appendChild(p); stage.appendChild(n);
+      box.appendChild(stage);
+    }
+    var ad = adBar(true); if (CLICK) ad.href = CLICK + encodeURIComponent(CONFIG.sponsor.url); box.appendChild(ad);
+    mount.appendChild(box);
+    snow(sn); warmImages();
+  }
+
   /* ---------- boot ---------- */
   var mountEl;
-  function refresh() { if (mountEl) buildStrip(mountEl); }
+  var mpuEl;
+  function refresh() { if (mountEl) buildStrip(mountEl); if (mpuEl) buildMpu(mpuEl); }
+  // another frame/tab of the same site scratched a door: redraw
+  addEventListener('storage', function (e) { if (e.key === CONFIG.storageKey) refresh(); });
   function boot() {
     var st = el('style'); st.textContent = css; document.head.appendChild(st);
     ['https://luben.tv', 'https://cdnv2.luben.tv'].forEach(function (h) { if (location.origin === h) return; var l = el('link'); l.rel = 'preconnect'; l.href = h; document.head.appendChild(l); });
     mountEl = document.getElementById('luben-rewind');
-    if (!mountEl) return;
-    buildStrip(mountEl);
+    mpuEl = document.getElementById('luben-rewind-mpu');
+    if (mountEl) buildStrip(mountEl);
+    if (mpuEl) { CLICK = mpuEl.getAttribute('data-click') || ''; if (CLICK.indexOf('%%') === 0) CLICK = ''; buildMpu(mpuEl); }
   }
   window.LubenRewind = { open: openModal,
     _transition: TEST ? function (i) { var d = document.querySelector('.lrw-door[data-date="' + CONFIG.days[i].date + '"]'); launch(d, CONFIG.days[i], true); } : undefined, mount: function (node) { mountEl = node; buildStrip(node); } };
