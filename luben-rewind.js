@@ -8,8 +8,7 @@
 
   var CONFIG = {
     sponsor: {
-      lead: 'Δες εδώ το',
-      text: 'Christmas Calendar της Stoiximan',
+      text: 'Christmas Calendar', // ΕΕΕΠ: no call to action (no «Δες εδώ», no arrow)
       url: 'https://promos.stoiximan.gr/christmas-calendar-2026/index.html',
       // exact line from the footer of the Stoiximan Christmas Calendar page
       legal: '21+ | ΑΡΜΟΔΙΟΣ ΡΥΘΜΙΣΤΗΣ ΕΕΕΠ | ΚΙΝΔΥΝΟΣ ΕΘΙΣΜΟΥ & ΑΠΩΛΕΙΑΣ ΠΕΡΙΟΥΣΙΑΣ | ΕΟΠΑΕ - ΓΡΑΜΜΗ ΣΥΜΒΟΥΛΕΥΤΙΚΗΣ: 1114 | ΠΑΙΞΕ ΥΠΕΥΘΥΝΑ',
@@ -89,11 +88,11 @@
 .lrw-mini.is-open span,.lrw-mini.is-open small{position:relative;z-index:1}\
 .lrw-ad{position:relative;z-index:2;display:block;margin-top:4px;border-radius:12px;overflow:hidden;background:#01143c;text-decoration:none;color:#fff;transition:filter .15s}\
 .lrw-ad:hover{filter:brightness(1.15)}\
-.lrw-ad-main{display:flex;align-items:center;gap:14px;padding:10px 12px 10px 16px}\
-.lrw-ad-logo{height:15px;width:auto;flex:0 0 auto}\
+.lrw-ad-main{display:flex;align-items:center;gap:10px;padding:10px 12px 10px 16px}\
+.lrw-ad-logo{height:17px;width:auto;flex:0 0 auto}\
 .lrw-ad-sep{width:1px;align-self:stretch;background:rgba(255,255,255,.2)}\
 .lrw-ad-txt{font-size:12px;font-weight:600;opacity:.85}\
-.lrw-ad-txt b{display:block;font-size:17px;font-weight:900;letter-spacing:.3px;text-transform:uppercase;opacity:1;line-height:1.05}\
+.lrw-ad-txt b{display:block;font-size:19px;font-weight:900;letter-spacing:.3px;text-transform:uppercase;opacity:1;line-height:1.05}\
 .lrw-ad-go{margin-left:auto;flex:0 0 auto;width:36px;height:36px;border-radius:50%;background:#0055ff;display:flex;align-items:center;justify-content:center}\
 .lrw-ad-ball{margin-left:auto;margin-top:-6px;width:40px;height:50px;filter:drop-shadow(0 0 8px rgba(80,140,255,.6));flex:0 0 auto;transform-origin:50% 0;animation:lrwSwing 2.6s ease-in-out infinite}\
 @keyframes lrwSwing{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}\
@@ -117,10 +116,10 @@
 .lrw-mpu .lrw-cap{font-size:11px;padding:18px 8px 6px}\
 .lrw-mpu .lrw-type{font-size:9px}\
 .lrw-mpu .lrw-ad{margin:0;border-radius:8px;flex:0 0 auto}\
-.lrw-mpu .lrw-ad-main{gap:8px;padding:5px 6px 5px 9px}\
-.lrw-mpu .lrw-ad-logo{height:10px}\
+.lrw-mpu .lrw-ad-main{gap:7px;padding:8px 9px;justify-content:center}\
+.lrw-mpu .lrw-ad-logo{height:12px}\
 .lrw-mpu .lrw-ad-txt{font-size:8px;line-height:1.1}\
-.lrw-mpu .lrw-ad-txt b{font-size:11px}\
+.lrw-mpu .lrw-ad-txt b{font-size:14px}\
 .lrw-mpu .lrw-ad-ball{display:none}\
 .lrw-mpu .lrw-ad-go{width:22px;height:22px}\
 .lrw-mpu .lrw-ad-go svg{width:11px;height:11px}\
@@ -261,10 +260,10 @@
   function adBar(shortLegal) {
     var s = CONFIG.sponsor;
     var a = el('a', 'lrw-ad',
-      '<span class="lrw-ad-main"><img class="lrw-ad-logo" alt="Stoiximan" src="' + s.logo + '"><span class="lrw-ad-sep"></span>' +
-      '<span class="lrw-ad-txt">' + esc(s.lead) + '<b>' + esc(s.text) + '</b></span>' +
+      '<span class="lrw-ad-main"><img class="lrw-ad-logo" alt="Stoiximan" src="' + s.logo + '">' +
+      '<span class="lrw-ad-txt"><b>' + esc(s.text) + '</b></span>' +
       '<svg class="lrw-ad-ball" viewBox="0 0 40 50" aria-hidden="true"><defs><radialGradient id="lrwBall" cx="35%" cy="38%" r="70%"><stop offset="0" stop-color="#6fa2ff"/><stop offset=".45" stop-color="#1f5cff"/><stop offset="1" stop-color="#0a2fa8"/></radialGradient><linearGradient id="lrwCap" x1="0" x2="1"><stop offset="0" stop-color="#8a5a14"/><stop offset=".5" stop-color="#ffd76a"/><stop offset="1" stop-color="#8a5a14"/></linearGradient></defs><path d="M17 6a3 3 0 1 1 6 0" fill="none" stroke="url(#lrwCap)" stroke-width="2"/><rect x="14" y="6" width="12" height="7" rx="1.5" fill="url(#lrwCap)"/><circle cx="20" cy="31" r="17.5" fill="url(#lrwBall)"/><ellipse cx="13" cy="23" rx="5" ry="3.2" fill="#fff" opacity=".45" transform="rotate(-35 13 23)"/></svg>' +
-      '<span class="lrw-ad-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>' +
+      '</span>' +
       '<span class="lrw-ad-legal"><img class="lrw-ad-eeep" alt="ΕΕΕΠ" src="' + s.eeep + '"><span>' + esc(shortLegal ? s.legalShort : s.legal) + '</span></span>');
     a.href = CONFIG.sponsor.url; a.target = '_blank'; a.rel = 'noopener sponsored';
     return a;
