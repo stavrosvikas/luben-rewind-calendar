@@ -381,6 +381,9 @@
     x.font = '800 ' + Math.round(Math.min(w * .1, h * .1)) + 'px ' + getComputedStyle(doorEl).fontFamily;
     if (state(day) === 'today') x.fillText('✦ ΣΗΜΕΡΑ ✦', w / 2, h * .74);
     else x.fillText('ΤΟ ΕΧΑΣΕΣ;', w / 2, h * .74);
+    var hs = Math.round(Math.min(w * .1, h * .085)), ff = getComputedStyle(doorEl).fontFamily;
+    do { x.font = '700 ' + hs + 'px ' + ff; } while (x.measureText('ΞΥΣΕ ΓΙΑ ΝΑ ΔΕΙΣ').width > w * .86 && --hs > 6);
+    x.globalAlpha = .85; x.fillText('ΞΥΣΕ ΓΙΑ ΝΑ ΔΕΙΣ', w / 2, h * .86); x.globalAlpha = 1;
     x.globalCompositeOperation = 'destination-out';
 
     var down = false, last = null, moves = 0, done = false;
