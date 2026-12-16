@@ -26,6 +26,9 @@
     storageKey: 'lubenRewind2026',
     containerClass: 'container', // luben.tv home sections use .container (max 980px, centered)
     days: [
+      {date: "2026-12-16", type: "Video", title: "Η μετεωρολόγος του MEGA έπαθε ERROR και εγκατέλειψε στα μισά", url: "https://luben.tv/video/i-meteorologos-tou-mega-epathe-error-kai-egkate-268672", img: "https://cdnv2.luben.tv/uploads/2026/03/swm-69bd7cdc1871b-159-1.jpg", line: ""},
+      {date: "2026-12-17", type: "Video", title: "Τα σαγόνια του ΛΑΓΟΚΕΦΑΛΟΥ [Official Trailer]", url: "https://luben.tv/video/ta-sagonia-tou-lagokefalou-official-trailer-273171", img: "https://cdnv2.luben.tv/uploads/2026/06/swm-6a5e37bb7d1cc-11111.jpg", line: ""},
+      {date: "2026-12-18", type: "Video", title: "ΡΟΥΦΣ ΤΟΥ STAR ΚΑΤΑΔΙΔΟΥΝ ΠΟΙΟΣ ΠΕΡΝΑΕΙ ΧΩΡΙΣ ΕΙΣΙΤΗΡΙΟ ΣΤΟΝ ΗΣΑΠ", url: "https://luben.tv/video/roufs-tou-star-katadidoun-poios-pernaei-ch-272314", img: "https://i.ytimg.com/vi/rR4Bc7YHZIQ/maxresdefault.jpg", line: ""},
       {date: "2026-12-19", type: "Video", title: "ΚΑΛΗΝΥΧΤΑ ΓΛΥΚΙΑ ΠΡΙΓΚΙΠΙΣΣΑ: Όλο το drama με την κολλητή του Αργυρού", url: "https://luben.tv/video/kalinychta-glykia-prigkipissa-olo-to-drama-277781", img: "https://cdnv2.luben.tv/uploads/2026/10/swm-6ace4e3b42fe6-1-.jpg", line: ""},
       {date: "2026-12-20", type: "Video", title: "ΜΟΥΦΑ ΒΙΒΛΙΟ για να το παίζετε διανοούμενοι, στο Dragons' Den", url: "https://luben.tv/video/moufa-vivlio-gia-na-to-paizete-dianoou-279087", img: "https://cdnv2.luben.tv/uploads/2026/10/swm-6ae3328e17da6-1-8.jpg", line: ""},
       {date: "2026-12-21", type: "Video", title: "ΨΙΛΟΝΑΡΚΙΣΣΟΣ ΜΠΡΟ ονόματι ΝΙΚΟΔΗΜΟΣ πάει GNTM", url: "https://luben.tv/video/psilonarkissos-bro-onomati-nikodimo-277173", img: "https://cdnv2.luben.tv/uploads/2026/10/swm-6abe52fea2768-1.jpg", line: ""},
