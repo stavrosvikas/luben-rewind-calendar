@@ -104,7 +104,8 @@
 .lrw-mini:hover{transform:translateY(-3px)}\
 .lrw-mini.is-locked{opacity:.45;cursor:default}\
 .lrw-mini.is-today{background:linear-gradient(135deg,var(--pink),#0055ff) border-box;border-color:transparent;box-shadow:0 0 14px rgba(255,43,110,.75)}\
-.lrw-mini.is-open::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.45)}\
+.lrw-mini.is-open:not(.is-today){background:rgba(255,43,110,.16);border-color:rgba(255,43,110,.55)}\
+.lrw-mini.is-open::after{content:"";position:absolute;top:5px;right:5px;width:14px;height:14px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 10 10%27%3E%3Cpath d=%27M3.5 2.5v5l4-2.5z%27 fill=%27%23ff2b6e%27/%3E%3C/svg%3E") center/10px no-repeat;box-shadow:0 1px 4px rgba(0,0,0,.4)}\
 .lrw-mini.is-open span,.lrw-mini.is-open small{position:relative;z-index:1}\
 .lrw-ad{position:relative;z-index:2;display:block;margin-top:4px;border-radius:12px;overflow:hidden;background:#00143c;text-decoration:none;color:#fff;transition:filter .15s}\
 .lrw-ad:hover{filter:brightness(1.12)}\
@@ -246,7 +247,6 @@
     var row = el('div', 'lrw-row');
     d.forEach(function (day) {
       var s = state(day), m = el('div', 'lrw-mini is-' + s + (isOpened(day) ? ' is-open' : ''), '<span>' + dayNum(day) + '</span><small>ΔΕΚ</small>');
-      if (isOpened(day)) m.style.backgroundImage = 'url("' + day.img + '")';
       if (s !== 'locked') m.onclick = function () { openModal(day.date); };
       row.appendChild(m);
     });
