@@ -1,64 +1,70 @@
 # Luben Rewind Calendar 2026
 
-Pinned strip on the luben.tv home page: 16 doors, 16–31 December 2026. You scratch today's door and the page for that piece of Luben content opens. A separate bar points to the Stoiximan Christmas Calendar.
+Μπάρα στην αρχική του luben.tv με 13 πορτάκια, **19–31 Δεκεμβρίου 2026**. Κάθε μέρα ξύνεται το σημερινό πορτάκι, παίζει το vortex της Stoiximan και ανοίγει η σελίδα του βίντεο στο luben.tv. Από κάτω υπάρχει η μπάρα της Stoiximan (Christmas Calendar) με τη νομική γραμμή και το logo της ΕΕΕΠ.
 
-Everything is in a single file, `luben-rewind.js`: styles, the Stoiximan logo, the ΕΕΕΠ logo and the sounds. No libraries, no build step.
+Υπάρχει και έκδοση **300×250** για τα άρθρα, που δείχνει μόνο τη σημερινή μέρα.
 
-## Putting it on luben.tv
+## Τι ανεβαίνει
 
-At the spot on the home page where the strip should go (we used just above **Luben Games**, `section.home-games`):
+```
+luben-rewind.js        το widget (styles, κείμενα, μέρες, logos Stoiximan και ΕΕΕΠ μέσα στο αρχείο)
+assets/                πρέπει να είναι δίπλα στο luben-rewind.js
+  stx-vortex.json        το vortex της Stoiximan (Lottie, από το After Effects τους)
+  lottie_light.min.js    ο player του Lottie (lottie-web 5.12.2), φορτώνει μόνο όταν χρειαστεί
+  stx-logo-sprite.png    το animation του logo Stoiximan
+  StoiximanSans-Bold.woff2
+```
+
+Το widget βρίσκει μόνο του τον φάκελο `assets/` δίπλα στο script. Αν τα αρχεία μπουν αλλού, βάλτε τη διαδρομή στο `CONFIG.assetBase` (π.χ. `'/static/rewind/'`, με `/` στο τέλος).
+
+Δεν χρειάζονται τα: `test.html`, `mpu.html`, `index.html` (σελίδες δοκιμής), `tools/` (πηγές του vortex και logos), `sheet-update.tsv`.
+
+## Μπάρα στην αρχική
+
+Στο σημείο της αρχικής που θα μπει (το είχαμε δοκιμάσει ακριβώς πάνω από τα **Luben Games**, `section.home-games`):
 
 ```html
 <div id="luben-rewind"></div>
 <script src="/path/luben-rewind.js" defer></script>
 ```
 
-- The strip places itself inside a `.container`, the same one the other home page sections use. So it has the same width and moves with them when the side menu opens on desktop.
-- If the site is an SPA and the home page re-renders, call `window.LubenRewind.mount(document.getElementById('luben-rewind'))` again.
-- Progress (which doors have been scratched) lives in `localStorage` under `lubenRewind2026`, so no cookie banner is needed.
-- Dates follow Athens time (`Europe/Athens`).
+- Μπαίνει μόνη της μέσα σε `.container`, όπως οι άλλες ενότητες της αρχικής, οπότε έχει το ίδιο πλάτος.
+- Αν η αρχική ξαναχτίζεται χωρίς reload (SPA), καλέστε ξανά `window.LubenRewind.mount(document.getElementById('luben-rewind'))`.
 
-## Changing content
-
-At the top of `luben-rewind.js`, in `CONFIG.days`, there is one entry per day: `date`, `type`, `title`, `url`, `img` and `line` (optional copy from the team).
-The Stoiximan bar is in `CONFIG.sponsor`: the text, the link and the legal line exactly as it appears in the footer of the Stoiximan calendar.
-
-## Testing
-
-Open `test.html` through a local server (for example `python -m http.server`):
-
-- `test.html?rewindTest=1`: every door can be scratched, nothing is saved, and every reload starts fresh.
-- `test.html?rewindToday=2026-12-24`: shows the calendar as if it were that day.
-
-`demo.html` (not in the repo) was only a local copy of the luben.tv home page used for the preview.
-
-## 300×250 μέσα στα άρθρα
-
-Ίδιο αρχείο, ίδια πρόοδος με το calendar: ό,τι ξύστηκε στο ένα εμφανίζεται ξυσμένο και στο άλλο.
+## 300×250 στα άρθρα
 
 ```html
 <div id="luben-rewind-mpu" data-click="%%CLICK_URL_UNESC%%"></div>
-<script src="/path/to/luben-rewind.js"></script>
+<script src="/path/luben-rewind.js" defer></script>
 ```
 
-- Δείχνει μόνο τη σημερινή μέρα, χωρίς πλοήγηση. Πριν τις 19/12 γράφει «Ξεκινάει 19 ΔΕΚ», μετά τις 31/12 δείχνει την τελευταία.
-- **Ad Manager:** για να είναι κοινή η πρόοδος, το creative πρέπει να τρέχει στο origin του luben.tv. Χρησιμοποιήστε Custom/HTML creative **χωρίς SafeFrame** («Serve into a SafeFrame» off). Σε SafeFrame το banner έχει δική του, ξεχωριστή αποθήκευση και ο χρήστης θα ξύνει ξανά.
-- Το `data-click` περνάει το click macro του ad server. Χωρίς αυτό, τα links ανοίγουν κανονικά.
-- Δοκιμή: `mpu.html`
+- Δείχνει μόνο τη σημερινή μέρα, χωρίς πλοήγηση. Πριν τις 19/12 γράφει «Ξεκινάει 19 ΔΕΚ». Μετά τις 31/12 δείχνει την τελευταία μέρα.
+- **Ad Manager:** για να είναι κοινή η πρόοδος με την αρχική, το creative πρέπει να τρέχει στο luben.tv. Custom/HTML creative **χωρίς SafeFrame** («Serve into a SafeFrame» off). Μέσα σε SafeFrame το banner έχει δική του αποθήκευση και ο χρήστης θα ξανάξυνε.
+- Το `data-click` περνάει το click macro του ad server. Χωρίς αυτό τα links ανοίγουν κανονικά.
 
-## Πώς ανοίγουν οι μέρες (δεν χρειάζεται να κάνει τίποτα ο Σπύρος)
+## Πώς δουλεύει live (δεν χρειάζεται να γίνει τίποτα κάθε μέρα)
 
-Όλα γίνονται αυτόματα από το ρολόι, με ώρα Ελλάδας (Europe/Athens), σε calendar και 300×250:
+Όλα πάνε με το ρολόι, σε ώρα Ελλάδας (Europe/Athens), και στην αρχική και στο 300×250:
 
 | Μέρα | Τι βλέπει ο χρήστης |
 |---|---|
-| Σημερινή | «ΞΥΣΕ ΜΕ ✦ ΣΗΜΕΡΑ ✦». Μόλις ξυστεί, ανοίγει το βίντεο |
-| Προηγούμενες | Ξύνονται κι αυτές («ΤΟ ΕΧΑΣΕΣ; ΞΥΣΕ ΤΟ») |
-| Επόμενες | Κλειδωμένες με λουκέτο, δεν ξύνονται |
-| Ήδη ξυσμένες | Thumbnail με κουμπί play. Ένα κλικ ανοίγει το βίντεο |
+| Σημερινή | Πορτάκι για ξύσιμο με «✦ ΣΗΜΕΡΑ ✦». Μόλις ξυστεί: vortex και μετά η σελίδα του βίντεο |
+| Προηγούμενες | Ξύνονται κι αυτές («ΤΟ ΕΧΑΣΕΣ;») |
+| Επόμενες | Κλειδωμένες με λουκέτο, δεν ανοίγουν |
+| Ήδη ξυσμένες | Thumbnail με play. Ένα κλικ ανοίγει το βίντεο |
 
-- Η νέα μέρα ανοίγει στις 00:00 ώρα Ελλάδας. Δεν χρειάζεται deploy ή αλλαγή κάθε μέρα.
-- Το 300×250 δείχνει μόνο τη σημερινή μέρα. Οι προηγούμενες ξύνονται μόνο μέσα στο calendar.
-- Οι μέρες, οι τίτλοι και τα links είναι στο `CONFIG.days`, στην κορυφή του `luben-rewind.js`. Για να αλλάξει βίντεο σε μια μέρα, αλλάζει μόνο εκεί.
-- Τι έχει ξύσει ο χρήστης κρατιέται στο `localStorage` του luben.tv (κλειδί `lubenRewind2026`), κοινό για calendar και 300×250.
-- Για έλεγχο άλλης μέρας: `?rewindToday=2026-12-24` στο URL. Για να ξύνονται όλα χωρίς να αποθηκεύεται τίποτα: `?rewindTest=1`.
+- Η νέα μέρα ανοίγει στις 00:00 ώρα Ελλάδας, ακόμα κι αν η σελίδα έμεινε ανοιχτή από χθες.
+- Η ώρα έρχεται από τον server του luben.tv (το header `Date` μιας μικρής HEAD κλήσης στο `/`), όχι από το ρολόι της συσκευής. Έτσι όποιος αλλάξει την ημερομηνία στο κινητό του δεν ανοίγει μελλοντικές μέρες. Αν ο server δεν απαντήσει σε 1,5s, χρησιμοποιείται το ρολόι της συσκευής.
+- Τι έχει ξύσει ο χρήστης κρατιέται στον browser του (`localStorage`, κλειδί `lubenRewind2026`), κοινό για αρχική και 300×250. Δεν είναι cookie και δεν χρειάζεται cookie banner.
+- Όσο ο χρήστης ξύνει, ο browser φορτώνει κρυφά τη σελίδα του βίντεο (Chrome/Edge), ώστε όταν τελειώσει το vortex να εμφανιστεί αμέσως.
+- Οι μέρες, οι τίτλοι, τα links και οι εικόνες είναι στο `CONFIG.days`, στην κορυφή του `luben-rewind.js`. Για να αλλάξει βίντεο μια μέρα, αλλάζει μόνο εκεί.
+- Η μπάρα της Stoiximan είναι στο `CONFIG.sponsor`: κείμενα, tracking link, νομική γραμμή.
+
+## Δοκιμή
+
+Τρέξτε έναν τοπικό server στον φάκελο (π.χ. `python -m http.server`) και ανοίξτε `test.html` (αρχική) ή `mpu.html` (300×250).
+
+- `?rewindToday=2026-12-24`: δείχνει το calendar σαν να ήταν εκείνη η μέρα.
+- `?rewindTest=1`: σαν να είναι 31/12, ξύνονται όλα, τίποτα δεν αποθηκεύεται, κάθε refresh ξεκινάει από την αρχή.
+
+Αυτά δουλεύουν **μόνο** σε localhost, 127.0.0.1 και *.github.io. Στο luben.tv αγνοούνται, ώστε κανείς να μην ανοίγει μελλοντικές μέρες από το URL. Για δοκιμή σε staging server, βάλτε προσωρινά `preview: true` στο `CONFIG` και ξανά `false` πριν το live.
